@@ -102,3 +102,5 @@ curl http://localhost:8000/domains/music
 ## License
 
 MIT
+
+Part of the [SuperInstance OpenConstruct](https://github.com/SuperInstance/OpenConstruct) ecosystem.
